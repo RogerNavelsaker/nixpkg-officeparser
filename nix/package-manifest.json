@@ -3,7 +3,7 @@
   "package": {
     "repo": "officeparser",
     "npmName": "officeparser",
-    "version": "8.9.0",
+    "version": "8.9.1",
     "packageRevision": 1
   },
   "binary": {
@@ -18,7 +18,7 @@
     "licenseSpdx": "MIT"
   },
   "dist": {
-    "url": "https://registry.npmjs.org/officeparser/-/officeparser-8.9.0.tgz",
-    "hash": "sha512-xev/YU26lCoynqatHl50DVVyVz6KFBfkP0cP7p+VXSVzZUOnDgY24os7p8zPmnHpCHqRZgmIyHCuOd3j6OHW5w=="
+    "url": "https://registry.npmjs.org/officeparser/-/officeparser-8.9.1.tgz",
+    "hash": "sha512-hkNIL7vMFfvQ0pC2VmH+jJYoLc3n79/+omNNu0vvRHk88b/8jyNpv8JxwfY5ZpQuAoT9ntNQjAQFkD/3Y+1YjQ=="
   }
 }
