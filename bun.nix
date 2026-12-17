@@ -117,9 +117,9 @@
     url = "https://registry.npmjs.org/node-fetch/-/node-fetch-2.7.0.tgz";
     hash = "sha512-c4FRfUm/dbcWZ7U+1Wq0AwCyFL+3nt2bEw05wfxSz+DWpWsitgmSgYmy2dQdWyKC1694ELPqMs/YzUSNozLt8A==";
   };
-  "officeparser@8.9.0" = fetchurl {
-    url = "https://registry.npmjs.org/officeparser/-/officeparser-8.9.0.tgz";
-    hash = "sha512-xev/YU26lCoynqatHl50DVVyVz6KFBfkP0cP7p+VXSVzZUOnDgY24os7p8zPmnHpCHqRZgmIyHCuOd3j6OHW5w==";
+  "officeparser@8.9.1" = fetchurl {
+    url = "https://registry.npmjs.org/officeparser/-/officeparser-8.9.1.tgz";
+    hash = "sha512-hkNIL7vMFfvQ0pC2VmH+jJYoLc3n79/+omNNu0vvRHk88b/8jyNpv8JxwfY5ZpQuAoT9ntNQjAQFkD/3Y+1YjQ==";
   };
   "opencollective-postinstall@2.0.3" = fetchurl {
     url = "https://registry.npmjs.org/opencollective-postinstall/-/opencollective-postinstall-2.0.3.tgz";
